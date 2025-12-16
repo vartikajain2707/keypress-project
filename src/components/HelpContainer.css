@@ -1,0 +1,11 @@
+.help-container {
+  margin-top: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.help-item {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #333;
+}
